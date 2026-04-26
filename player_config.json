@@ -1,0 +1,18 @@
+{
+  "account_info": {
+    "nickname": "SERVER_OWNER",
+    "level": 100,
+    "exp": 9999999,
+    "rank": "Grandmaster"
+  },
+  "wallet": {
+    "diamonds": 999999,
+    "gold": 999999,
+    "badges": 5000
+  },
+  "status": {
+    "is_vip": true,
+    "all_characters_unlocked": true,
+    "anti_ban_active": true
+  }
+}
